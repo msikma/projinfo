@@ -11,6 +11,6 @@
   "license": "MIT",
   "dependencies": {
     "chalk": "^2.4.2",
-    "glob": "^7.1.4"
+    "glob": "^13.0.6"
   }
 }
